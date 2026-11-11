@@ -190,8 +190,7 @@ export default function Home() {
     <main>
       <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
         <a className="brand" href="#top" aria-label="Engma Thailand home">
-          <img src={assetPath('/assets/engma-logo.png')} alt="Engma 英格玛" />
-          <span>THAILAND</span>
+          <img src={assetPath('/assets/engma-thailand-logo.png')} alt="Engma Thailand" />
         </a>
         <nav className={menuOpen ? 'is-open' : ''} aria-label="เมนูหลัก">
           <a href="#about" onClick={() => setMenuOpen(false)}>เกี่ยวกับเรา</a>
@@ -479,7 +478,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <div className="footer-brand"><img src={assetPath('/assets/engma-logo.png')} alt="Engma" /><p>Professionalism · Mutual Prosperity · Cross-cultural Respect</p></div>
+        <div className="footer-brand"><img src={assetPath('/assets/engma-thailand-logo.png')} alt="Engma Thailand" /><p>Professionalism · Mutual Prosperity · Cross-cultural Respect</p></div>
         <div className="footer-links"><a href="#about">เกี่ยวกับเรา</a><a href="#services">บริการ</a><a href="#sectors">อุตสาหกรรม</a><a href="#advantages">จุดแข็ง</a><a href="#process">ขั้นตอน</a></div>
         <div className="footer-end"><span>ENGMA (THAILAND) COMPANY LIMITED</span><span>© 2026 ENGMA THAILAND</span></div>
       </footer>
