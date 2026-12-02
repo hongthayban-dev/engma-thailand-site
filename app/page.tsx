@@ -10,8 +10,8 @@ const images = {
   engmaGroup: '/assets/team.webp',
   pain: '/assets/bangkok-downtown-thailand-in-urban-city-in-asia-2026-10-05-20-10-14-utc.jpg',
   resources: '/assets/factory.webp',
-  localResources: '/assets/placeholder/local-resources.svg',
-  team: '/assets/placeholder/team.svg',
+  localResources: '/assets/bangkok-downtown-thailand-in-urban-city-in-asia-2026-10-05-20-09-03-utc.jpg',
+  team: '/assets/teamwork-collaboration-success-at-manufacturing-wo-2026-09-24-04-38-50-utc.jpg',
   compliance: '/assets/legal.webp',
   process: '/assets/process-office.webp',
   closing: '/assets/closing.webp',
@@ -399,7 +399,7 @@ export default function Home() {
       </section>
 
       <section className="local section">
-        <div className="local-image"><img src={assetPath(images.localResources)} alt="ท่าเรือ RoRo ของ Namyong Group (ภาพชั่วคราว)" /></div>
+        <div className="local-image"><img src={assetPath(images.localResources)} alt="ทิวทัศน์กรุงเทพมหานครและพระพุทธรูปในเมือง" /></div>
         <div className="local-copy">
           <p className="section-kicker">LOCAL NETWORK</p>
           <h2>ทรัพยากรท้องถิ่น<br />เชื่อมต่อได้รวดเร็ว</h2>
@@ -414,7 +414,7 @@ export default function Home() {
 
       <section className="team-section">
         <div className="team-inner section">
-          <div className="team-image"><img src={assetPath(images.team)} alt="ทีมงาน Engma (ภาพชั่วคราว)" /></div>
+          <div className="team-image"><img src={assetPath(images.team)} alt="ทีมงานร่วมมือกันในโรงงาน" /></div>
           <div className="team-copy">
             <p className="section-kicker light">EXPERIENCED TEAM</p>
             <h2>ทีมงานมากประสบการณ์<br />ลงมือได้จริง</h2>
