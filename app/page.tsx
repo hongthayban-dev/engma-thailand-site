@@ -8,7 +8,7 @@ const images = {
   hero: '/assets/the-grand-palace-of-bangkok-thailand-2026-09-23-12-44-44-utc.jpg',
   taiding: '/assets/thai-port.webp',
   engmaGroup: '/assets/team.webp',
-  pain: '/assets/bangkok.webp',
+  pain: '/assets/bangkok-downtown-thailand-in-urban-city-in-asia-2026-10-05-20-10-14-utc.jpg',
   resources: '/assets/factory.webp',
   localResources: '/assets/placeholder/local-resources.svg',
   team: '/assets/placeholder/team.svg',
