@@ -57,12 +57,12 @@ h1 span { color: var(--lime); display: inline-block; margin-left: .13em; }
 .play { font-style: normal; width: 26px; height: 26px; border-radius: 50%; background: white; color: var(--blue); display: inline-grid; place-items: center; font-size: 8px; }
 .button-ghost:hover .play { background: var(--ink); color: white; }
 .hero-rail { position: absolute; z-index: 3; bottom: 0; left: 0; right: 0; min-height: 118px; display: grid; grid-template-columns: repeat(4, 1fr); padding: 20px clamp(24px, 9vw, 150px); background: rgb(4 20 35 / 74%); backdrop-filter: blur(18px); border-top: 1px solid rgb(255 255 255 / 12%); }
-.hero-rail > div { display: flex; align-items: baseline; gap: 15px; padding: 0 28px; border-right: 1px solid rgb(255 255 255 / 15%); }
+.hero-rail > div { display: flex; align-items: center; padding: 0 28px; border-right: 1px solid rgb(255 255 255 / 15%); }
 .hero-rail > div:first-child { padding-left: 0; }
 .hero-rail > div:last-child { border: 0; }
 .hero-rail strong { font: 500 clamp(30px, 3vw, 48px)/1 Arial, sans-serif; letter-spacing: -.06em; }
-.hero-rail strong span { font-size: .42em; letter-spacing: 0; color: var(--lime); margin-left: 3px; }
-.hero-rail div > span { color: rgb(255 255 255 / 55%); font-size: 11px; line-height: 1.45; max-width: 110px; }
+.hero-rail strong span { font-family: var(--font-noto-thai), "Noto Sans Thai", sans-serif; font-weight: 600; font-size: .42em; letter-spacing: 0; color: var(--lime); margin-left: 6px; }
+.hero-rail strong span.plus { margin-left: 2px; }
 .scroll-cue { position: absolute; z-index: 4; right: 35px; bottom: 144px; font: 500 8px/1 Arial, sans-serif; letter-spacing: .18em; writing-mode: vertical-rl; color: rgb(255 255 255 / 58%); display: flex; align-items: center; gap: 10px; }
 .scroll-cue span { width: 1px; height: 48px; background: linear-gradient(var(--lime), transparent); }
 
@@ -292,6 +292,7 @@ footer { padding: 70px clamp(24px, 6vw, 90px) 30px; background: #071622; color: 
 .footer-links { display: flex; gap: 32px; padding: 28px 0 60px; color: rgb(255 255 255 / 62%); font-size: 12px; }
 .footer-links a:hover { color: var(--lime); }
 .footer-end { display: flex; justify-content: space-between; color: rgb(255 255 255 / 28%); font: 500 9px/1 Arial, sans-serif; letter-spacing: .08em; }
+.footer-end a:hover { color: var(--lime); }
 
 @keyframes slowZoom { from { transform: scale(1.02); } to { transform: scale(1.1); } }
 @keyframes orbit { from { transform: rotate(0); } to { transform: rotate(360deg); } }
@@ -331,6 +332,7 @@ footer { padding: 70px clamp(24px, 6vw, 90px) 30px; background: #071622; color: 
   .hero-content { margin-left: 24px; padding-right: 24px; }
   .hero-rail { grid-template-columns: repeat(2, 1fr); padding: 16px 24px; }
   .hero-rail > div { padding: 6px 12px; }
+  .hero-rail > div:nth-child(odd) { padding-left: 0; }
   .hero-rail > div:nth-child(2) { border-right: 0; }
   .scroll-cue { display: none; }
   .intro, .section-heading, .industry-copy, .expertise, .local, .comparison-head, .process-head { grid-template-columns: 1fr; display: grid; gap: 32px; }

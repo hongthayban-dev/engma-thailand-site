@@ -199,7 +199,7 @@ export default function Home() {
           <a href="#advantages" onClick={() => setMenuOpen(false)}>จุดแข็ง</a>
           <a href="#process" onClick={() => setMenuOpen(false)}>ขั้นตอน</a>
         </nav>
-        <a className="header-cta" href="#contact">ปรึกษาผู้เชี่ยวชาญ <span>↗</span></a>
+        <a className="header-cta" href={assetPath('/job.html')}>ร่วมงานกับเรา <span>↗</span></a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="เปิดเมนู" aria-expanded={menuOpen}>
           <span /><span />
         </button>
@@ -220,10 +220,10 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-rail" aria-label="สถิติสำคัญ">
-          <div><strong>24</strong><span>ปีของกลุ่ม Engma</span></div>
-          <div><strong>2<span>แสน+</span></strong><span>พนักงานที่ส่งตัวไปประจำ</span></div>
-          <div><strong>240<span>+</span></strong><span>สาขาทั่วประเทศจีน</span></div>
-          <div><strong>5<span>ล้าน</span></strong><span>คนที่ฝึกอบรมและจัดหางานสะสม</span></div>
+          <div><strong>24<span>ปี</span></strong></div>
+          <div><strong>2<span>แสนคน+</span></strong></div>
+          <div><strong>240<span className="plus">+</span><span>สาขา</span></strong></div>
+          <div><strong>5<span>ล้านผู้เข้าร่วม</span></strong></div>
         </div>
         <a className="scroll-cue" href="#about" aria-label="เลื่อนไปส่วนถัดไป"><span /> SCROLL TO EXPLORE</a>
       </section>
@@ -474,13 +474,13 @@ export default function Home() {
       <section className="closing" id="contact">
         <img src={assetPath(images.closing)} alt="วัดอรุณ กรุงเทพมหานคร" />
         <div className="closing-shade" />
-        <div className="closing-content"><p>OUR COMMITMENT</p><h2>ให้ทุกธุรกิจจีนที่เข้าสู่ตลาดไทย<br />ได้รับบริการ HR ที่ไว้วางใจได้</h2><p className="closing-values">มืออาชีพ · ร่วมกันเติบโต · เคารพข้ามวัฒนธรรม</p><div><a className="button button-primary" href="https://www.engmahro.com/lianxiwomen/" target="_blank" rel="noreferrer">เริ่มต้นพูดคุยกับเรา <span>↗</span></a><a className="button button-ghost" href="mailto:engmahro@engma.net">engmahro@engma.net</a></div></div>
+        <div className="closing-content"><p>OUR COMMITMENT</p><h2>ให้ทุกธุรกิจจีนที่เข้าสู่ตลาดไทย<br />ได้รับบริการ HR ที่ไว้วางใจได้</h2><p className="closing-values">มืออาชีพ · ร่วมกันเติบโต · เคารพข้ามวัฒนธรรม</p><div><a className="button button-primary" href="tel:+66997824724">โทร 099 7824724 <span>↗</span></a><a className="button button-ghost" href="mailto:info@engma.co.th">info@engma.co.th</a></div></div>
       </section>
 
       <footer>
         <div className="footer-brand"><img src={assetPath('/assets/engma-thailand-logo.png')} alt="Engma Thailand" /><p>Professionalism · Mutual Prosperity · Cross-cultural Respect</p></div>
         <div className="footer-links"><a href="#about">เกี่ยวกับเรา</a><a href="#services">บริการ</a><a href="#sectors">อุตสาหกรรม</a><a href="#advantages">จุดแข็ง</a><a href="#process">ขั้นตอน</a></div>
-        <div className="footer-end"><span>ENGMA (THAILAND) COMPANY LIMITED</span><span>© 2026 ENGMA THAILAND</span></div>
+        <div className="footer-end"><span>ENGMA (THAILAND) COMPANY LIMITED</span><span><a href="tel:+66997824724">TEL 099 7824724</a> · <a href="mailto:info@engma.co.th">info@engma.co.th</a></span><span>© 2026 ENGMA THAILAND</span></div>
       </footer>
     </main>
   );

@@ -28,7 +28,8 @@
 - ⚠️ **ภาพชั่วคราว รอเจ้าของหารูปจริงมาเปลี่ยน:**
   - `public/assets/placeholder/local-resources.svg` — ท่าเรือ RoRo ของ Namyong Group (แนะนำ 1600 × 1100 px)
   - `public/assets/placeholder/team.svg` — ทีมงาน / สำนักงาน Engma (แนะนำ 1200 × 1500 px)
-- ปุ่มติดต่อใช้ `engmahro@engma.net` และลิงก์ https://www.engmahro.com/lianxiwomen/
+- ข้อมูลติดต่อ (ส่วนท้ายหน้า + footer): อีเมล `info@engma.co.th` โทร `099 7824724`
+- ปุ่ม "ร่วมงานกับเรา" บน header ลิงก์ไป [public/job.html](public/job.html) — ตอนนี้เป็นหน้าเปล่า รอใส่เนื้อหา
 - แบบ 1 เดิมเก็บไว้อ้างอิงที่ `app/_design-1-archived/` (ขึ้นต้น `_` จึงไม่เป็น route) — แบบ 2 ลบทิ้งแล้ว
 
 ## การอัปเดตเว็บ
@@ -61,7 +62,7 @@
 - [ ] **รูปเก่าค้างใน cache Cloudflare** — ลบจาก NAS แล้ว แต่ยังเปิดได้ถ้ารู้ URL (หมดอายุเองราว 2 ธ.ค. 2026) ถ้าจะล้างก่อน: บัญชี `momotaromeet@gmail.com` → โซน `engma.co.th` → Caching → Configuration → Custom Purge ใส่ `https://engma.co.th/assets/` ตามด้วย `bangkok.webp`, `bpo.webp`, `closing.webp`, `engma-logo.png`, `factory.webp`, `legal.webp`, `process-office.webp`, `team.webp`, `thai-port.webp`
 - [ ] **เปลี่ยนภาพชั่วคราว 2 ภาพ** (ดูหัวข้อ "เนื้อหาเว็บ")
 - [ ] **MX record พิมพ์ผิด** `lt3.aspmx.l.google.com` ควรเป็น `alt3.aspmx.l.google.com`
-- [ ] **ตัดสินใจเรื่องอีเมล `@engma.co.th`** — ตอนนี้เว็บใช้ `engmahro@engma.net` (NAS ทำอีเมลไม่ได้ ต้องใช้ Google Workspace / Zoho แล้วตั้ง MX ใน Cloudflare)
+- [ ] **ยืนยันว่ากล่องอีเมล `info@engma.co.th` มีจริงใน Google Workspace** — เว็บใช้อีเมลนี้แล้ว (2 ธ.ค. 2026)
 - [ ] **`node_modules` ในโปรเจคเสีย** — เป็นไฟล์ symlink ไป `/tmp/engma_site_runtime/node_modules` ที่หายไปแล้ว ต้องลบแล้ว `npm ci` ใหม่ก่อน build ในเครื่อง
 - [ ] `out/` และ `outputs/engma-hostatom.zip` เป็นของเก่า 15 ต.ค. — อย่าเอาไปใช้
 - [ ] ปิดลิงก์ chatgpt.site เก่า (ทำได้จากแอป Codex เท่านั้น) หรือปล่อยไว้แต่อย่าส่งให้ลูกค้าแล้ว
