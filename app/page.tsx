@@ -198,6 +198,7 @@ export default function Home() {
           <a href="#sectors" onClick={() => setMenuOpen(false)}>อุตสาหกรรม</a>
           <a href="#advantages" onClick={() => setMenuOpen(false)}>จุดแข็ง</a>
           <a href="#process" onClick={() => setMenuOpen(false)}>ขั้นตอน</a>
+          <a href="#contact" onClick={() => setMenuOpen(false)}>ติดต่อเรา</a>
         </nav>
         <a className="header-cta" href={assetPath('/job.html')}>ร่วมงานกับเรา <span>↗</span></a>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="เปิดเมนู" aria-expanded={menuOpen}>
@@ -479,7 +480,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-brand"><img src={assetPath('/assets/engma-thailand-logo.png')} alt="Engma Thailand" /><p>Professionalism · Mutual Prosperity · Cross-cultural Respect</p></div>
-        <div className="footer-links"><a href="#about">เกี่ยวกับเรา</a><a href="#services">บริการ</a><a href="#sectors">อุตสาหกรรม</a><a href="#advantages">จุดแข็ง</a><a href="#process">ขั้นตอน</a></div>
+        <div className="footer-links"><a href="#about">เกี่ยวกับเรา</a><a href="#services">บริการ</a><a href="#sectors">อุตสาหกรรม</a><a href="#advantages">จุดแข็ง</a><a href="#process">ขั้นตอน</a><a href="#contact">ติดต่อเรา</a></div>
         <div className="footer-end"><span>ENGMA (THAILAND) COMPANY LIMITED</span><span><a href="tel:+66997824724">TEL 099 7824724</a> · <a href="mailto:info@engma.co.th">info@engma.co.th</a></span><span>© 2026 ENGMA THAILAND</span></div>
       </footer>
     </main>
