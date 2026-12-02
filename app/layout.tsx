@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Noto_Sans_Thai } from 'next/font/google';
+import { Noto_Sans_Thai, Noto_Serif_Thai } from 'next/font/google';
 import './globals.css';
 
 const publicSiteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://engma-thailand.hongthayban.chatgpt.site';
@@ -8,6 +8,12 @@ const notoThai = Noto_Sans_Thai({
   variable: '--font-noto-thai',
   subsets: ['thai', 'latin'],
   weight: ['300', '400', '500', '600', '700'],
+});
+
+const notoSerifThai = Noto_Serif_Thai({
+  variable: '--font-noto-serif-thai',
+  subsets: ['thai', 'latin'],
+  weight: ['400', '700'],
 });
 
 export const metadata: Metadata = {
@@ -34,7 +40,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="th">
-      <body className={notoThai.variable}>{children}</body>
+      <body className={`${notoThai.variable} ${notoSerifThai.variable}`}>{children}</body>
     </html>
   );
 }

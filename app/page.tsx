@@ -30,6 +30,51 @@ type Service = {
   value: string[];
 };
 
+type Locale = 'th' | 'zh' | 'en';
+
+const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
+  en: {
+    'เกี่ยวกับเรา': 'About us',
+    'บริการ': 'Services',
+    'อุตสาหกรรม': 'Industries',
+    'จุดแข็ง': 'Why Engma',
+    'ขั้นตอน': 'Our process',
+    'ติดต่อเรา': 'Contact',
+    'ร่วมงานกับเรา': 'Careers',
+    'บริการ HR ครบวงจร': 'End-to-end HR services',
+    'สำหรับ': 'for ',
+    'ธุรกิจจีนในไทย': 'Chinese businesses in Thailand',
+    'สรรหาบุคลากร เอาต์ซอร์สไลน์ผลิต งานเงินเดือนและประกันสังคม วีซ่า และที่ปรึกษาการลงทุน': 'Recruitment, production outsourcing, payroll and social security, visas, and investment consulting.',
+    'ครบในที่เดียว โดยทีมร่วมทุนจีน–ไทย ที่เข้าใจทั้งกฎหมายและวัฒนธรรมของสองประเทศ': 'All in one place, delivered by a China–Thailand joint-venture team that understands both countries’ laws and cultures.',
+    'สำรวจบริการ': 'Explore services',
+    'รู้จัก Engma Thailand': 'Discover Engma Thailand',
+    'ความเชี่ยวชาญ': 'Expertise',
+    'ด้าน': 'combined',
+    'เชื่อมกับพลังท้องถิ่นไทย': 'with Thailand’s local strengths',
+    'รู้จักสองผู้ถือหุ้น': 'Meet our shareholders',
+  },
+  zh: {
+    'เกี่ยวกับเรา': '关于我们',
+    'บริการ': '服务',
+    'อุตสาหกรรม': '行业',
+    'จุดแข็ง': '我们的优势',
+    'ขั้นตอน': '服务流程',
+    'ติดต่อเรา': '联系我们',
+    'ร่วมงานกับเรา': '加入我们',
+    'บริการ HR ครบวงจร': '一站式人力资源服务',
+    'สำหรับ': '服务于',
+    'ธุรกิจจีนในไทย': '在泰中资企业',
+    'สรรหาบุคลากร เอาต์ซอร์สไลน์ผลิต งานเงินเดือนและประกันสังคม วีซ่า และที่ปรึกษาการลงทุน': '涵盖人才招聘、生产线外包、薪资与社保、签证及投资咨询。',
+    'ครบในที่เดียว โดยทีมร่วมทุนจีน–ไทย ที่เข้าใจทั้งกฎหมายและวัฒนธรรมของสองประเทศ': '由中泰合资团队一站式交付，深入理解两国法律与文化。',
+    'สำรวจบริการ': '了解服务',
+    'รู้จัก Engma Thailand': '了解 Engma Thailand',
+    'ความเชี่ยวชาญ': '专业能力',
+    'ด้าน': '融合',
+    'เชื่อมกับพลังท้องถิ่นไทย': '泰国本土力量',
+    'รู้จักสองผู้ถือหุ้น': '了解两家股东',
+  },
+};
+
 const services: Service[] = [
   {
     key: 'bpo', group: 'outsourcing', no: '01', title: 'บริหารกระบวนการธุรกิจ', en: 'BPO', image: '/assets/bpo.webp',
@@ -161,10 +206,14 @@ const processSteps = [
 ];
 
 export default function Home() {
+  const [locale, setLocale] = useState<Locale>('th');
   const [activeGroup, setActiveGroup] = useState('all');
   const [activeService, setActiveService] = useState('bpo');
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+
+  const t = (text: string) => locale === 'th' ? text : translations[locale][text] ?? text;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -172,6 +221,16 @@ export default function Home() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    const savedLocale = window.localStorage.getItem('site-locale');
+    if (savedLocale === 'th' || savedLocale === 'zh' || savedLocale === 'en') setLocale(savedLocale);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    window.localStorage.setItem('site-locale', locale);
+  }, [locale]);
 
   const visibleServices = useMemo(
     () => activeGroup === 'all' ? services : services.filter((service) => service.group === activeGroup),
@@ -193,14 +252,31 @@ export default function Home() {
           <img src={assetPath('/assets/engma-thailand-logo.png')} alt="Engma Thailand" />
         </a>
         <nav className={menuOpen ? 'is-open' : ''} aria-label="เมนูหลัก">
-          <a href="#about" onClick={() => setMenuOpen(false)}>เกี่ยวกับเรา</a>
-          <a href="#services" onClick={() => setMenuOpen(false)}>บริการ</a>
-          <a href="#sectors" onClick={() => setMenuOpen(false)}>อุตสาหกรรม</a>
-          <a href="#advantages" onClick={() => setMenuOpen(false)}>จุดแข็ง</a>
-          <a href="#process" onClick={() => setMenuOpen(false)}>ขั้นตอน</a>
-          <a href="#contact" onClick={() => setMenuOpen(false)}>ติดต่อเรา</a>
+          <a href="#about" onClick={() => setMenuOpen(false)}>{t('เกี่ยวกับเรา')}</a>
+          <a href="#services" onClick={() => setMenuOpen(false)}>{t('บริการ')}</a>
+          <a href="#sectors" onClick={() => setMenuOpen(false)}>{t('อุตสาหกรรม')}</a>
+          <a href="#advantages" onClick={() => setMenuOpen(false)}>{t('จุดแข็ง')}</a>
+          <a href="#process" onClick={() => setMenuOpen(false)}>{t('ขั้นตอน')}</a>
+          <a href="#contact" onClick={() => setMenuOpen(false)}>{t('ติดต่อเรา')}</a>
         </nav>
-        <a className="header-cta" href={assetPath('/job.html')}>ร่วมงานกับเรา <span>↗</span></a>
+        <div className="header-actions">
+          <div className="language-switcher">
+            <button className="language-toggle" type="button" aria-label="เลือกภาษา" aria-expanded={languageMenuOpen} aria-controls="language-menu" onClick={() => setLanguageMenuOpen(!languageMenuOpen)}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" /></svg>
+              <span>{locale.toUpperCase()}</span>
+            </button>
+            {languageMenuOpen && (
+              <div className="language-menu" id="language-menu" aria-label="ภาษา">
+                {([['th', 'ไทย'], ['zh', '中文'], ['en', 'English']] as const).map(([code, label]) => (
+                  <button type="button" key={code} aria-current={locale === code ? 'true' : undefined} onClick={() => { setLocale(code); setLanguageMenuOpen(false); }}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+          <a className="header-cta" href={assetPath('/job.html')}>{t('ร่วมงานกับเรา')} <span>↗</span></a>
+        </div>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="เปิดเมนู" aria-expanded={menuOpen}>
           <span /><span />
         </button>
@@ -213,11 +289,11 @@ export default function Home() {
         <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
         <div className="hero-content">
           <p className="eyebrow"><span /> ENGMA THAILAND · PEOPLE / BUSINESS / BEYOND</p>
-          <h1>บริการ HR ครบวงจร<br />สำหรับ<span>ธุรกิจจีนในไทย</span></h1>
-          <p className="hero-copy">สรรหาบุคลากร เอาต์ซอร์สไลน์ผลิต งานเงินเดือนและประกันสังคม วีซ่า และที่ปรึกษาการลงทุน<br />ครบในที่เดียว โดยทีมร่วมทุนจีน–ไทย ที่เข้าใจทั้งกฎหมายและวัฒนธรรมของสองประเทศ</p>
+          <h1>{t('บริการ HR ครบวงจร')}<br />{t('สำหรับ')}<span>{t('ธุรกิจจีนในไทย')}</span></h1>
+          <p className="hero-copy">{t('สรรหาบุคลากร เอาต์ซอร์สไลน์ผลิต งานเงินเดือนและประกันสังคม วีซ่า และที่ปรึกษาการลงทุน')}<br />{t('ครบในที่เดียว โดยทีมร่วมทุนจีน–ไทย ที่เข้าใจทั้งกฎหมายและวัฒนธรรมของสองประเทศ')}</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#services">สำรวจบริการ <span>↓</span></a>
-            <a className="button button-ghost" href="#about"><i className="play">▶</i> รู้จัก Engma Thailand</a>
+            <a className="button button-primary" href="#services">{t('สำรวจบริการ')} <span>↓</span></a>
+            <a className="button button-ghost" href="#about"><i className="play">▶</i> {t('รู้จัก Engma Thailand')}</a>
           </div>
         </div>
         <div className="hero-rail" aria-label="สถิติสำคัญ">
@@ -232,11 +308,15 @@ export default function Home() {
       <section className="intro section" id="about">
         <div className="section-heading">
           <p className="section-kicker">01 / ABOUT ENGMA THAILAND</p>
-          <h2>ความเชี่ยวชาญจากจีน<br />เชื่อมกับพลังท้องถิ่นไทย</h2>
+          <h2 className="intro-title" data-locale={locale}>
+            <span>{t('ความเชี่ยวชาญ')}</span>
+            <span className="intro-title-emphasis">{t('ด้าน')}</span>
+            <span>{t('เชื่อมกับพลังท้องถิ่นไทย')}</span>
+          </h2>
         </div>
         <div className="intro-copy">
           <p className="lead">Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Taiding ASEAN ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน</p>
-          <a className="text-link" href="#shareholders">รู้จักสองผู้ถือหุ้น <span>↘</span></a>
+          <a className="text-link" href="#shareholders">{t('รู้จักสองผู้ถือหุ้น')} <span>↘</span></a>
         </div>
       </section>
 
