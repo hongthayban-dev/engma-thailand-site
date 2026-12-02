@@ -5,7 +5,7 @@ import { assetPath } from './site-path';
 
 // รูปทั้งหมดของหน้า — ไฟล์ใน /assets/placeholder/ เป็นภาพชั่วคราว รอเปลี่ยนเป็นภาพจริง
 const images = {
-  hero: '/assets/bangkok.webp',
+  hero: '/assets/the-grand-palace-of-bangkok-thailand-2026-09-23-12-44-44-utc.jpg',
   taiding: '/assets/thai-port.webp',
   engmaGroup: '/assets/team.webp',
   pain: '/assets/bangkok.webp',
