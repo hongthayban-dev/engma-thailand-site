@@ -174,13 +174,13 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ช่องทางจัดหาบุคลากรท้องถิ่นในไทย ตั้งแต่แรงงานจำนวนมากถึงผู้บริหารระดับสูง — จัดหาจำนวนมากควบคู่การสร้างคนระยะยาว รองรับการเร่งกำลังผลิตและแผนกำลังคน': 'Local talent sourcing in Thailand, from large frontline workforces to senior executives. Combine volume hiring with long-term talent development to support growth and workforce planning.',
     'Engma Group': 'Engma Group',
     'ถ่ายทอดความเชี่ยวชาญด้าน HR และประสบการณ์บริหารโครงการ': 'HR expertise and project-management experience.',
-    'Taiding ASEAN': 'Taiding ASEAN',
+    'Thai Biz Panorama': 'Thai Biz Panorama',
     'ทรัพยากรอุตสาหกรรมท้องถิ่น และความสัมพันธ์ภาครัฐ–ธุรกิจไทย–จีน': 'Local industry resources and Thai–Chinese government and business connections.',
     'ทีมส่งมอบในไทย': 'Thailand Delivery Team',
     'ทีมท้องถิ่นที่ลงมือดูแลงานจริงในพื้นที่': 'Local teams providing hands-on service delivery.',
     'เคารพวัฒนธรรม': 'Cultural Respect',
     'เคารพและสร้างสมดุลความแตกต่างทางวัฒนธรรมจีน–ไทย': 'Respect and balance differences between Chinese and Thai cultures.',
-    'รวมพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่ไว้วางใจได้ ช่วยให้ทุกธุรกิจที่มาไทยหยั่งรากได้อย่างไร้กังวล และเติบโตได้เต็มที่': 'We unite Chinese and Thai expertise through trusted HR services, helping every business entering Thailand establish itself with confidence and reach its full potential.',
+    'ผสานพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่เชื่อถือได้ เคียงข้างทุกธุรกิจในการปักหลัก เติบโต และก้าวสู่ความสำเร็จในประเทศไทยอย่างมั่นใจและไร้กังวล': 'We combine Chinese and Thai expertise with reliable HR services, standing beside every business as it settles in, grows, and succeeds in Thailand with confidence and peace of mind.',
     'ความเป็นมืออาชีพ': 'Professionalism',
     'ร่วมกันเติบโตอย่างยั่งยืน': 'Mutual and sustainable growth',
     'เคารพความต่างทางวัฒนธรรม': 'Respect for cultural differences',
@@ -193,10 +193,10 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ท่าเรือ RoRo ในเอเชีย': 'RoRo port in Asia',
     'คันส่งออกต่อปี': 'vehicles exported annually',
     'อุตสาหกรรมที่ Engma ให้บริการ': 'Industries served by Engma',
-    'ผู้ให้บริการทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมเอาต์ซอร์สภาคการผลิต ภาคบริการ อินเทอร์เน็ต เศรษฐกิจแพลตฟอร์ม การเงิน และงานบริการรัฐวิสาหกิจ': 'A leading Chinese HR services provider spanning manufacturing, services, internet, platform businesses, finance, and state-owned enterprise services.',
-    'สมาชิกองค์กรระดับโลกของ WEC (World Employment Confederation) รายแรกของจีน': 'China’s first member of the World Employment Confederation (WEC).',
-    'ติด 10 อันดับแบรนด์บริการ HR ของจีน ปี 2025': 'Ranked among China’s Top 10 HR service brands in 2025.',
-    'ได้รับรางวัลระดับประเทศกว่า 30 รางวัล': 'Recipient of more than 30 national awards.',
+    'ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมการให้บริการแก่ภาคอุตสาหกรรมการผลิต ภาคบริการ ธุรกิจอินเทอร์เน็ต เทคโนโลยีสารสนเทศ (IT) ธุรกิจการเงิน และรัฐวิสาหกิจ': 'A leading Chinese HR services provider serving manufacturing, services, internet businesses, information technology (IT), finance, and state-owned enterprises.',
+    'เป็นบริษัทจีนแห่งแรกที่ได้รับสถานะสมาชิกองค์กรระดับโลกของ World Employment Confederation (WEC)': 'The first Chinese company to become a global corporate member of the World Employment Confederation (WEC).',
+    'ได้รับการจัดอันดับให้อยู่ใน TOP 10 แบรนด์ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีนอย่างต่อเนื่องหลายปี': 'Ranked among China’s Top 10 leading HR service brands for many consecutive years.',
+    'มีลูกค้าองค์กรกว่า 5,700 แห่ง': 'Serving more than 5,700 corporate clients.',
     'เมืองในจีน': 'cities in China',
     'ลูกค้าองค์กร': 'enterprise clients',
     'ENGMA GROUP AT A GLANCE': 'ENGMA GROUP AT A GLANCE',
@@ -208,7 +208,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'คนที่ฝึกอบรมและจัดหางานสะสม': 'cumulative training and job placements',
     'พนักงานที่ส่งตัวไปประจำ': 'employees assigned to client sites',
     'รางวัลระดับประเทศ': 'national awards',
-    'แบรนด์บริการ HR จีน ปี 2025': 'Chinese HR service brands, 2025',
+    'แบรนด์บริการ HR จีน ปี 2026': 'Chinese HR service brands, 2026',
     'รายได้กลุ่มต่อปี (หยวน)': 'annual group revenue (CNY)',
     'ภาษีที่กลุ่มจ่ายต่อปี (หยวน)': 'annual group tax paid (CNY)',
     'กรุงเทพมหานคร ศูนย์กลางธุรกิจของประเทศไทย': 'Bangkok, Thailand’s business hub',
@@ -278,11 +278,15 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ปี': 'years',
     'แสนคน+': 'people',
     'สาขา': 'offices',
-    'ล้านผู้เข้าร่วม': 'million participants',
+    'ล้านคน+': 'million+',
+    'นับตั้งแต่ก่อตั้ง ENGMA Group': 'since ENGMA Group was founded',
+    'พนักงานที่ปฏิบัติงานประจำต่างประเทศทั่วโลก': 'employees on overseas assignments worldwide',
+    'สาขาทั่วโลก': 'offices worldwide',
+    'ผู้ผ่านการฝึกอบรมและได้รับการจัดหางานสะสม': 'people trained and placed in total',
     'เลื่อนไปส่วนถัดไป': 'Scroll to the next section',
     'SCROLL TO EXPLORE': 'SCROLL TO EXPLORE',
     '01 / ABOUT ENGMA THAILAND': '01 / ABOUT ENGMA THAILAND',
-    'Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Taiding ASEAN ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน': 'Engma (Thailand) is a joint venture between Engma Group and Taiding ASEAN. We specialize in HR services for Chinese businesses expanding overseas, bringing Chinese and Thai cultures together.',
+    'Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Thai Biz Panorama ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน': 'Engma (Thailand) is a joint venture between Engma Group and Thai Biz Panorama. We specialize in HR services for Chinese businesses expanding overseas, bringing Chinese and Thai cultures together.',
     'ระบบสนับสนุนสี่ด้าน': 'Four pillars of support',
     'OUR MISSION': 'OUR MISSION',
     'OUR VALUES': 'OUR VALUES',
@@ -292,7 +296,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'สำนักงานและทีมปฏิบัติการของ Engma': 'Engma office and operations team',
     'อุตสาหกรรมที่ให้บริการ': 'Industries served',
     'จุดแข็งจากฝั่งไทย': 'Strengths from Thailand',
-    'Taiding ASEAN · Namyong Group': 'Taiding ASEAN · Namyong Group',
+    'Thai Biz Panorama · Namyong Group': 'Thai Biz Panorama · Namyong Group',
     'Government Access': 'Government Access',
     'เชื่อมภาครัฐ–ธุรกิจโดยตรง': 'Direct government and business connections',
     'เปิดช่องทางประสานภาครัฐ ตีความนโยบาย และสื่อสารกับหน่วยงานกำกับได้ในจุดเดียว': 'Coordinate with government, interpret policy, and communicate with regulators through one point of contact.',
@@ -301,7 +305,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ระบุความเสี่ยงด้านการจ้างงานล่วงหน้า เลี่ยงปัญหาการบริหารที่ไม่เข้ากับบริบทไทย': 'Identify employment risks early and avoid management approaches that do not fit the Thai context.',
     'Industry Gateway': 'Industry Gateway',
     'เชื่อมอุตสาหกรรมและคนโดยตรง': 'Direct industry and talent connections',
-    'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Taiding เข้าถึงบุคลากรท้องถิ่น': 'Connect directly with automotive manufacturers through Namyong and access local talent through Taiding.',
+    'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Thai Biz Panorama เข้าถึงบุคลากรท้องถิ่น': 'Connect directly with automotive manufacturers through Namyong and access local talent through Thai Biz Panorama.',
     'จุดแข็งจากฝั่งจีน': 'Strengths from China',
     'China Insight': 'China Insight',
     'เข้าใจธุรกิจจีนโดยไม่ต้องแปล': 'Understand Chinese business without translation',
@@ -324,7 +328,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'LOCAL NETWORK': 'LOCAL NETWORK',
     'ทรัพยากรท้องถิ่น': 'Local resources',
     'เชื่อมต่อได้รวดเร็ว': 'connected quickly',
-    'อาศัยทรัพยากรที่ Taiding ASEAN และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์': 'Drawing on resources built in Thailand by Taiding ASEAN and Namyong Group, we help businesses understand the local industry and connect with industrial estates, companies, talent, and service providers. This reduces the time and cost of building a network from scratch.',
+    'อาศัยทรัพยากรที่ Thai Biz Panorama และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์': 'Drawing on resources built in Thailand by Thai Biz Panorama and Namyong Group, we help businesses understand the local industry and connect with industrial estates, companies, talent, and service providers. This reduces the time and cost of building a network from scratch.',
     'กลุ่มธุรกิจหลากหลายของไทย ก่อตั้งปี 1974 ครอบคลุมขนส่งทางเรือและโลจิสติกส์ การค้า สื่อ การแพทย์ และพลังงาน เป็นเจ้าของท่าเรือ RoRo สำหรับรถยนต์โดยเฉพาะ อันดับ 4 ของโลก อันดับ 2 ของเอเชีย และแห่งเดียวในไทย เป็นศูนย์กลางสำคัญของการส่งออกและความร่วมมือเศรษฐกิจจีน–ไทย': 'A diversified Thai business group founded in 1974, spanning maritime transport and logistics, trade, media, healthcare, and energy. It operates Thailand’s only dedicated automotive RoRo port, ranked fourth worldwide and second in Asia, supporting exports and China–Thailand economic cooperation.',
     '52 ปี': '52 years',
     'ประสบการณ์': 'of experience',
@@ -540,13 +544,13 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ช่องทางจัดหาบุคลากรท้องถิ่นในไทย ตั้งแต่แรงงานจำนวนมากถึงผู้บริหารระดับสูง — จัดหาจำนวนมากควบคู่การสร้างคนระยะยาว รองรับการเร่งกำลังผลิตและแผนกำลังคน': '在泰国建立本地人才渠道，覆盖大批量一线员工至高级管理人员。结合批量招聘与长期人才培养，支持产能扩张和人力规划。',
     'Engma Group': 'Engma Group',
     'ถ่ายทอดความเชี่ยวชาญด้าน HR และประสบการณ์บริหารโครงการ': '输出人力资源专业能力与项目管理经验。',
-    'Taiding ASEAN': 'Taiding ASEAN',
+    'Thai Biz Panorama': 'Thai Biz Panorama',
     'ทรัพยากรอุตสาหกรรมท้องถิ่น และความสัมพันธ์ภาครัฐ–ธุรกิจไทย–จีน': '拥有本地产业资源及中泰政商关系网络。',
     'ทีมส่งมอบในไทย': '泰国交付团队',
     'ทีมท้องถิ่นที่ลงมือดูแลงานจริงในพื้นที่': '由本地团队在现场执行并管理服务。',
     'เคารพวัฒนธรรม': '尊重文化',
     'เคารพและสร้างสมดุลความแตกต่างทางวัฒนธรรมจีน–ไทย': '尊重并平衡中泰文化差异。',
-    'รวมพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่ไว้วางใจได้ ช่วยให้ทุกธุรกิจที่มาไทยหยั่งรากได้อย่างไร้กังวล และเติบโตได้เต็มที่': '汇聚中泰智慧，以值得信赖的人力资源服务，帮助每一家进入泰国的企业安心扎根、充分发展。',
+    'ผสานพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่เชื่อถือได้ เคียงข้างทุกธุรกิจในการปักหลัก เติบโต และก้าวสู่ความสำเร็จในประเทศไทยอย่างมั่นใจและไร้กังวล': '融合中泰智慧，以值得信赖的人力资源服务，陪伴每一家企业在泰国扎根、成长，安心自信地迈向成功。',
     'ความเป็นมืออาชีพ': '专业精神',
     'ร่วมกันเติบโตอย่างยั่งยืน': '共同可持续发展',
     'เคารพความต่างทางวัฒนธรรม': '尊重文化差异',
@@ -559,10 +563,10 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ท่าเรือ RoRo ในเอเชีย': '亚洲滚装船港口',
     'คันส่งออกต่อปี': '年出口车辆',
     'อุตสาหกรรมที่ Engma ให้บริการ': 'Engma 服务的行业',
-    'ผู้ให้บริการทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมเอาต์ซอร์สภาคการผลิต ภาคบริการ อินเทอร์เน็ต เศรษฐกิจแพลตฟอร์ม การเงิน และงานบริการรัฐวิสาหกิจ': '中国领先的人力资源服务商，业务涵盖制造业、服务业、互联网、平台经济、金融及国有企业服务。',
-    'สมาชิกองค์กรระดับโลกของ WEC (World Employment Confederation) รายแรกของจีน': '中国首家加入世界就业联合会（WEC）的企业。',
-    'ติด 10 อันดับแบรนด์บริการ HR ของจีน ปี 2025': '入选 2025 年中国人力资源服务品牌前十。',
-    'ได้รับรางวัลระดับประเทศกว่า 30 รางวัล': '获得三十余项国家级奖项。',
+    'ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมการให้บริการแก่ภาคอุตสาหกรรมการผลิต ภาคบริการ ธุรกิจอินเทอร์เน็ต เทคโนโลยีสารสนเทศ (IT) ธุรกิจการเงิน และรัฐวิสาหกิจ': '中国领先的人力资源服务商，服务范围涵盖制造业、服务业、互联网、信息技术（IT）、金融及国有企业。',
+    'เป็นบริษัทจีนแห่งแรกที่ได้รับสถานะสมาชิกองค์กรระดับโลกของ World Employment Confederation (WEC)': '首家获得世界就业联合会（WEC）全球企业会员资格的中国企业。',
+    'ได้รับการจัดอันดับให้อยู่ใน TOP 10 แบรนด์ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีนอย่างต่อเนื่องหลายปี': '连续多年跻身中国人力资源服务领先品牌前十。',
+    'มีลูกค้าองค์กรกว่า 5,700 แห่ง': '服务企业客户超过 5,700 家。',
     'เมืองในจีน': '个中国城市',
     'ลูกค้าองค์กร': '家企业客户',
     'ข้อมูลสำคัญของกลุ่ม Engma': 'Engma 集团关键数据',
@@ -574,7 +578,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'Staffing': '技术人才外包',
     'HRO': '人力资源外包',
     'RPO': '项目制招聘',
-    'Top 10': '前十',
+    'Top 8': '前八',
     '250,000': '25万',
     '5M': '500万',
     '200,000+': '20万+',
@@ -593,7 +597,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'คนที่ฝึกอบรมและจัดหางานสะสม': '累计培训及就业人数',
     'พนักงานที่ส่งตัวไปประจำ': '派驻员工人数',
     'รางวัลระดับประเทศ': '项国家级奖项',
-    'แบรนด์บริการ HR จีน ปี 2025': '2025 年中国人力资源服务品牌',
+    'แบรนด์บริการ HR จีน ปี 2026': '2026 年中国人力资源服务品牌',
     'รายได้กลุ่มต่อปี (หยวน)': '集团年收入（人民币）',
     'ภาษีที่กลุ่มจ่ายต่อปี (หยวน)': '集团年纳税额（人民币）',
     'กรุงเทพมหานคร ศูนย์กลางธุรกิจของประเทศไทย': '曼谷，泰国的商业中心',
@@ -663,18 +667,22 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ปี': '年',
     'แสนคน+': '万人以上',
     'สาขา': '个分支机构',
-    'ล้านผู้เข้าร่วม': '万人参与',
+    'ล้านคน+': '万人以上',
+    'นับตั้งแต่ก่อตั้ง ENGMA Group': 'ENGMA Group 成立至今',
+    'พนักงานที่ปฏิบัติงานประจำต่างประเทศทั่วโลก': '全球海外派驻员工',
+    'สาขาทั่วโลก': '全球分支机构',
+    'ผู้ผ่านการฝึกอบรมและได้รับการจัดหางานสะสม': '累计培训及安置就业人数',
     'เลื่อนไปส่วนถัดไป': '滚动至下一部分',
     'SCROLL TO EXPLORE': '向下滚动，了解更多',
     '01 / ABOUT ENGMA THAILAND': '01 / 关于 ENGMA THAILAND',
-    'Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Taiding ASEAN ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน': 'Engma (Thailand) 是 Engma Group 与 Taiding ASEAN 的合资企业，专为拓展海外业务的中国企业提供人力资源服务，融合中泰文化与经验。',
+    'Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Thai Biz Panorama ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน': 'Engma (Thailand) 是 Engma Group 与 Thai Biz Panorama 的合资企业，专为拓展海外业务的中国企业提供人力资源服务，融合中泰文化与经验。',
     'ระบบสนับสนุนสี่ด้าน': '四大支撑体系',
     'OUR MISSION': '我们的使命',
     'OUR VALUES': '我们的价值观',
     'THAI SHAREHOLDER': '泰方股东',
     'CHINESE SHAREHOLDER': '中方股东',
     'จุดแข็งจากฝั่งไทย': '泰方优势',
-    'Taiding ASEAN · Namyong Group': 'Taiding ASEAN · Namyong Group',
+    'Thai Biz Panorama · Namyong Group': 'Thai Biz Panorama · Namyong Group',
     'Government Access': '政务资源',
     'เชื่อมภาครัฐ–ธุรกิจโดยตรง': '直连政府与企业',
     'เปิดช่องทางประสานภาครัฐ ตีความนโยบาย และสื่อสารกับหน่วยงานกำกับได้ในจุดเดียว': '一站式对接政府部门、解读政策并与监管机构沟通。',
@@ -683,7 +691,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ระบุความเสี่ยงด้านการจ้างงานล่วงหน้า เลี่ยงปัญหาการบริหารที่ไม่เข้ากับบริบทไทย': '提前识别用工风险，避免采用不适合泰国环境的管理方式。',
     'Industry Gateway': '产业通道',
     'เชื่อมอุตสาหกรรมและคนโดยตรง': '直连产业与人才',
-    'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Taiding เข้าถึงบุคลากรท้องถิ่น': '通过 Namyong 对接汽车制造商，通过 Taiding 获取本地人才。',
+    'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Thai Biz Panorama เข้าถึงบุคลากรท้องถิ่น': '通过 Namyong 对接汽车制造商，通过 Thai Biz Panorama 获取本地人才。',
     'จุดแข็งจากฝั่งจีน': '中方优势',
     'China Insight': '洞察中国企业',
     'เข้าใจธุรกิจจีนโดยไม่ต้องแปล': '深入理解中国企业',
@@ -706,7 +714,7 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'LOCAL NETWORK': '本地网络',
     'ทรัพยากรท้องถิ่น': '本地资源',
     'เชื่อมต่อได้รวดเร็ว': '快速连接',
-    'อาศัยทรัพยากรที่ Taiding ASEAN และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์': '依托 Taiding ASEAN 与 Namyong Group 在泰国积累的资源，帮助企业了解当地产业环境，并按需对接工业园区、企业、人才及相关服务机构，减少从零开始拓展资源所需的时间与成本。',
+    'อาศัยทรัพยากรที่ Thai Biz Panorama และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์': '依托 Thai Biz Panorama 与 Namyong Group 在泰国积累的资源，帮助企业了解当地产业环境，并按需对接工业园区、企业、人才及相关服务机构，减少从零开始拓展资源所需的时间与成本。',
     'กลุ่มธุรกิจหลากหลายของไทย ก่อตั้งปี 1974 ครอบคลุมขนส่งทางเรือและโลจิสติกส์ การค้า สื่อ การแพทย์ และพลังงาน เป็นเจ้าของท่าเรือ RoRo สำหรับรถยนต์โดยเฉพาะ อันดับ 4 ของโลก อันดับ 2 ของเอเชีย และแห่งเดียวในไทย เป็นศูนย์กลางสำคัญของการส่งออกและความร่วมมือเศรษฐกิจจีน–ไทย': 'Namyong Group 创立于 1974 年，是泰国多元化企业集团，业务涵盖海运物流、贸易、媒体、医疗和能源。集团拥有泰国唯一的汽车专用滚装船港口，排名全球第四、亚洲第二，是汽车出口及中泰经贸合作的重要枢纽。',
     '52 ปี': '52 年',
     'ประสบการณ์': '经验',
@@ -875,7 +883,7 @@ const groups = [
 
 const pillars = [
   ['01', 'Engma Group', 'ถ่ายทอดความเชี่ยวชาญด้าน HR และประสบการณ์บริหารโครงการ'],
-  ['02', 'Taiding ASEAN', 'ทรัพยากรอุตสาหกรรมท้องถิ่น และความสัมพันธ์ภาครัฐ–ธุรกิจไทย–จีน'],
+  ['02', 'Thai Biz Panorama', 'ทรัพยากรอุตสาหกรรมท้องถิ่น และความสัมพันธ์ภาครัฐ–ธุรกิจไทย–จีน'],
   ['03', 'ทีมส่งมอบในไทย', 'ทีมท้องถิ่นที่ลงมือดูแลงานจริงในพื้นที่'],
   ['04', 'เคารพวัฒนธรรม', 'เคารพและสร้างสมดุลความแตกต่างทางวัฒนธรรมจีน–ไทย'],
 ];
@@ -900,11 +908,11 @@ const industries = ['ยานยนต์และชิ้นส่วน', '�
 
 const advantageSides = [
   {
-    mark: 'TH', title: 'จุดแข็งจากฝั่งไทย', partner: 'Taiding ASEAN · Namyong Group',
+    mark: 'TH', title: 'จุดแข็งจากฝั่งไทย', partner: 'Thai Biz Panorama · Namyong Group',
     items: [
       ['01', 'Government Access', 'เชื่อมภาครัฐ–ธุรกิจโดยตรง', 'เปิดช่องทางประสานภาครัฐ ตีความนโยบาย และสื่อสารกับหน่วยงานกำกับได้ในจุดเดียว'],
       ['02', 'Risk Advisory', 'มองความเสี่ยงก่อนเกิด', 'ระบุความเสี่ยงด้านการจ้างงานล่วงหน้า เลี่ยงปัญหาการบริหารที่ไม่เข้ากับบริบทไทย'],
-      ['03', 'Industry Gateway', 'เชื่อมอุตสาหกรรมและคนโดยตรง', 'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Taiding เข้าถึงบุคลากรท้องถิ่น'],
+      ['03', 'Industry Gateway', 'เชื่อมอุตสาหกรรมและคนโดยตรง', 'ผ่าน Namyong เชื่อมผู้ผลิตรถยนต์โดยตรง ผ่าน Thai Biz Panorama เข้าถึงบุคลากรท้องถิ่น'],
     ],
   },
   {
@@ -1042,10 +1050,10 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-rail" aria-label={t('สถิติสำคัญ')}>
-          <div><strong>24<span>{t('ปี')}</span></strong></div>
-          <div><strong>{heroFigures[locale].workforce}<span>{t('แสนคน+')}</span></strong></div>
-          <div><strong>240<span className="plus">+</span><span>{t('สาขา')}</span></strong></div>
-          <div><strong>{heroFigures[locale].participants}<span>{t('ล้านผู้เข้าร่วม')}</span></strong></div>
+          <div><strong>24<span>{t('ปี')}</span></strong><small>{t('นับตั้งแต่ก่อตั้ง ENGMA Group')}</small></div>
+          <div><strong>{heroFigures[locale].workforce}<span>{t('แสนคน+')}</span></strong><small>{t('พนักงานที่ปฏิบัติงานประจำต่างประเทศทั่วโลก')}</small></div>
+          <div><strong>280<span className="plus">+</span><span>{t('สาขา')}</span></strong><small>{t('สาขาทั่วโลก')}</small></div>
+          <div><strong>{heroFigures[locale].participants}<span>{t('ล้านคน+')}</span></strong><small>{t('ผู้ผ่านการฝึกอบรมและได้รับการจัดหางานสะสม')}</small></div>
         </div>
         <a className="scroll-cue" href="#about" aria-label={t('เลื่อนไปส่วนถัดไป')}><span /> {t('SCROLL TO EXPLORE')}</a>
       </section>
@@ -1060,7 +1068,7 @@ export default function Home() {
           </h2>
         </div>
         <div className="intro-copy">
-          <p className="lead">{t('Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Taiding ASEAN ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน')}</p>
+          <p className="lead">{t('Engma (Thailand) เป็นบริษัทร่วมทุนระหว่าง Engma Group และ Thai Biz Panorama ผู้ให้บริการ HR สำหรับธุรกิจจีนที่ขยายสู่ต่างประเทศโดยเฉพาะ มีรากฐานที่หลอมรวมวัฒนธรรมจีนและไทยไว้ด้วยกัน')}</p>
           <a className="text-link" href="#shareholders">{t('รู้จักสองผู้ถือหุ้น')} <span>↘</span></a>
         </div>
       </section>
@@ -1074,7 +1082,7 @@ export default function Home() {
         <div className="mission">
           <div>
             <small>{t('OUR MISSION')}</small>
-            <blockquote>{t('รวมพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่ไว้วางใจได้ ช่วยให้ทุกธุรกิจที่มาไทยหยั่งรากได้อย่างไร้กังวล และเติบโตได้เต็มที่')}</blockquote>
+            <blockquote>{t('ผสานพลังภูมิปัญญาจีน–ไทย ด้วยบริการ HR ที่เชื่อถือได้ เคียงข้างทุกธุรกิจในการปักหลัก เติบโต และก้าวสู่ความสำเร็จในประเทศไทยอย่างมั่นใจและไร้กังวล')}</blockquote>
           </div>
           <div>
             <small>{t('OUR VALUES')}</small>
@@ -1093,7 +1101,7 @@ export default function Home() {
           <div className="card-overlay" />
           <div className="shareholder-content">
             <p>{t('THAI SHAREHOLDER')}</p>
-            <h3>Taiding ASEAN</h3>
+            <h3>Thai Biz Panorama</h3>
             <p className="description">{t('ผู้ดำเนินงานเชิงลึกด้านความสัมพันธ์ภาครัฐ–ธุรกิจไทย–จีน องค์กรสื่อสารครบวงจรในเครือ Namyong Group ที่เน้นงานสื่อ ประชาสัมพันธ์ และกิจกรรมวัฒนธรรม–การศึกษา')}</p>
             <ul className="shareholder-points">
               <li>{t('ผู้จัดทำนิตยสารเศรษฐกิจการค้ารายเดือนสองภาษาไทย–จีน 《东盟博览》')}</li>
@@ -1109,13 +1117,13 @@ export default function Home() {
           <div className="shareholder-content">
             <p>{t('CHINESE SHAREHOLDER')}</p>
             <h3>Engma Group</h3>
-            <p className="description">{t('ผู้ให้บริการทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมเอาต์ซอร์สภาคการผลิต ภาคบริการ อินเทอร์เน็ต เศรษฐกิจแพลตฟอร์ม การเงิน และงานบริการรัฐวิสาหกิจ')}</p>
+            <p className="description">{t('ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีน ครอบคลุมการให้บริการแก่ภาคอุตสาหกรรมการผลิต ภาคบริการ ธุรกิจอินเทอร์เน็ต เทคโนโลยีสารสนเทศ (IT) ธุรกิจการเงิน และรัฐวิสาหกิจ')}</p>
             <ul className="shareholder-points">
-              <li>{t('สมาชิกองค์กรระดับโลกของ WEC (World Employment Confederation) รายแรกของจีน')}</li>
-              <li>{t('ติด 10 อันดับแบรนด์บริการ HR ของจีน ปี 2025')}</li>
-              <li>{t('ได้รับรางวัลระดับประเทศกว่า 30 รางวัล')}</li>
+              <li>{t('เป็นบริษัทจีนแห่งแรกที่ได้รับสถานะสมาชิกองค์กรระดับโลกของ World Employment Confederation (WEC)')}</li>
+              <li>{t('ได้รับการจัดอันดับให้อยู่ใน TOP 10 แบรนด์ผู้ให้บริการด้านทรัพยากรบุคคลชั้นนำของจีนอย่างต่อเนื่องหลายปี')}</li>
+              <li>{t('มีลูกค้าองค์กรกว่า 5,700 แห่ง')}</li>
             </ul>
-            <div className="micro-stats"><span><b>2002</b>{t('ก่อตั้ง')}</span><span><b>90+</b>{t('เมืองในจีน')}</span><span><b>240+</b>{t('สาขา')}</span><span><b>5,400+</b>{t('ลูกค้าองค์กร')}</span></div>
+            <div className="micro-stats"><span><b>2002</b>{t('ก่อตั้ง')}</span><span><b>90+</b>{t('เมืองในจีน')}</span><span><b>240+</b>{t('สาขา')}</span><span><b>5,700+</b>{t('ลูกค้าองค์กร')}</span></div>
           </div>
         </article>
       </section>
@@ -1124,8 +1132,8 @@ export default function Home() {
         <div className="numbers-title"><p className="section-kicker">{t('ENGMA GROUP AT A GLANCE')}</p><h2>{t('ความเชื่อมั่น')}<br />{t('ที่วัดผลได้')}</h2><small>{t('ข้อมูล ณ มกราคม 2026')}</small></div>
         {[
           ['1,200+', 'ทีมบริหารมืออาชีพ'], ['250,000', 'บุคลากรที่ฝึกอบรมและจัดหาต่อปี'], ['5M', 'คนที่ฝึกอบรมและจัดหางานสะสม'],
-          ['200,000+', 'พนักงานที่ส่งตัวไปประจำ'], ['5,400+', 'ลูกค้าองค์กร'], ['30+', 'รางวัลระดับประเทศ'],
-          ['Top 10', 'แบรนด์บริการ HR จีน ปี 2025'], ['10.2B', 'รายได้กลุ่มต่อปี (หยวน)'], ['427M', 'ภาษีที่กลุ่มจ่ายต่อปี (หยวน)'],
+          ['200,000+', 'พนักงานที่ส่งตัวไปประจำ'], ['5,700+', 'ลูกค้าองค์กร'], ['30+', 'รางวัลระดับประเทศ'],
+          ['Top 8', 'แบรนด์บริการ HR จีน ปี 2026'], ['10.2B', 'รายได้กลุ่มต่อปี (หยวน)'], ['427M', 'ภาษีที่กลุ่มจ่ายต่อปี (หยวน)'],
         ].map(([value, label]) => <div className="number-item" key={label}><strong>{t(value)}</strong><span>{t(label)}</span></div>)}
       </section>
 
@@ -1228,7 +1236,7 @@ export default function Home() {
         <div className="local-copy">
           <p className="section-kicker">{t('LOCAL NETWORK')}</p>
           <h2>{t('ทรัพยากรท้องถิ่น')}<br />{t('เชื่อมต่อได้รวดเร็ว')}</h2>
-          <p>{t('อาศัยทรัพยากรที่ Taiding ASEAN และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์')}</p>
+          <p>{t('อาศัยทรัพยากรที่ Thai Biz Panorama และ Namyong Group สั่งสมในไทย ช่วยให้ธุรกิจเข้าใจสภาพแวดล้อมอุตสาหกรรมไทย และเชื่อมต่อนิคมอุตสาหกรรม บริษัท บุคลากร และหน่วยงานบริการที่เกี่ยวข้องตามความต้องการจริง ลดเวลาและต้นทุนในการเริ่มหาทรัพยากรจากศูนย์')}</p>
           <div className="local-note">
             <b>Namyong Group</b>
             <p>{t('กลุ่มธุรกิจหลากหลายของไทย ก่อตั้งปี 1974 ครอบคลุมขนส่งทางเรือและโลจิสติกส์ การค้า สื่อ การแพทย์ และพลังงาน เป็นเจ้าของท่าเรือ RoRo สำหรับรถยนต์โดยเฉพาะ อันดับ 4 ของโลก อันดับ 2 ของเอเชีย และแห่งเดียวในไทย เป็นศูนย์กลางสำคัญของการส่งออกและความร่วมมือเศรษฐกิจจีน–ไทย')}</p>
