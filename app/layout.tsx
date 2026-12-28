@@ -19,7 +19,7 @@ const notoSerifThai = Noto_Serif_Thai({
 export const metadata: Metadata = {
   metadataBase: new URL(publicSiteUrl),
   title: 'Engma Thailand | บริการทรัพยากรบุคคลจีน-ไทย',
-  description: 'พันธมิตรบริการทรัพยากรบุคคลครบวงจร สำหรับธุรกิจจีนที่ลงทุนและเติบโตในประเทศไทย',
+  description: 'พันธมิตรด้านบริการทรัพยากรบุคคลแบบครบวงจร เพื่อสนับสนุนธุรกิจจีนในการลงทุนและเติบโตอย่างยั่งยืนในประเทศไทย',
   openGraph: {
     type: 'website',
     locale: 'th_TH',

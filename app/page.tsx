@@ -412,18 +412,18 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ดูแลสรรหา จ่ายเงินเดือน ยื่นประกันสังคมและสวัสดิการตามกฎหมาย และแจ้งเตือนความเสี่ยง': 'Manage recruitment, payroll, statutory social security and benefits, and risk alerts.',
     'ประเมินและพัฒนา': 'Review and improve',
     'ทบทวนผลด้านต้นทุน ประสิทธิภาพ และการปฏิบัติตามกฎหมาย เพื่อปรับแผนต่อเนื่อง': 'Review cost, performance, and compliance to continuously refine the plan.',
-    'วัดอรุณ กรุงเทพมหานคร': 'Wat Arun, Bangkok',
+    'วัดอรุณราชวรารามราชวรมหาวิหาร กรุงเทพมหานคร': 'Wat Arun, Bangkok',
     'OUR COMMITMENT': 'OUR COMMITMENT',
-    'ให้ทุกธุรกิจจีนที่เข้าสู่ตลาดไทย': 'Helping every Chinese business entering Thailand',
-    'ได้รับบริการ HR ที่ไว้วางใจได้': 'access trusted HR services',
-    'มืออาชีพ · ร่วมกันเติบโต · เคารพข้ามวัฒนธรรม': 'Professionalism · Mutual prosperity · Cross-cultural respect',
-    'โทร 099 7824724': 'Call +66 99 782 4724',
+    'เพื่อสนับสนุนธุรกิจจีนทุกรายที่เข้ามาดำเนินธุรกิจในประเทศไทย': 'Helping every Chinese business entering Thailand',
+    'ได้รับบริการด้านทรัพยากรบุคคลที่เชื่อถือได้และไว้วางใจได้': 'access trusted HR services',
+    'มืออาชีพ · เติบโตไปด้วยกัน · เคารพความหลากหลายทางวัฒนธรรม': 'Professionalism · Mutual prosperity · Cross-cultural respect',
+    'ติดต่อสอบถาม 099 7824724': 'Call +66 99 782 4724',
     'Professionalism · Mutual Prosperity · Cross-cultural Respect': 'Professionalism · Mutual Prosperity · Cross-cultural Respect',
     'ENGMA (THAILAND) COMPANY LIMITED': 'ENGMA (THAILAND) COMPANY LIMITED',
     'TEL 099 7824724': 'TEL +66 99 782 4724',
     '© 2026 ENGMA THAILAND': '© 2026 ENGMA THAILAND',
     'Engma Thailand | บริการทรัพยากรบุคคลจีน-ไทย': 'Engma Thailand | China–Thailand HR Services',
-    'พันธมิตรบริการทรัพยากรบุคคลครบวงจร สำหรับธุรกิจจีนที่ลงทุนและเติบโตในประเทศไทย': 'Your end-to-end HR partner for Chinese businesses investing and growing in Thailand.',
+    'พันธมิตรด้านบริการทรัพยากรบุคคลแบบครบวงจร เพื่อสนับสนุนธุรกิจจีนในการลงทุนและเติบโตอย่างยั่งยืนในประเทศไทย': 'Your end-to-end HR partner for Chinese businesses investing and growing in Thailand.',
     '24 ปี': '24 years',
     '2 แสนคน+': '200,000+ people',
     '5 ล้านคน': '5 million people',
@@ -799,18 +799,18 @@ const translations: Record<Exclude<Locale, 'th'>, Record<string, string>> = {
     'ดูแลสรรหา จ่ายเงินเดือน ยื่นประกันสังคมและสวัสดิการตามกฎหมาย และแจ้งเตือนความเสี่ยง': '持续管理招聘、薪资、法定社保与福利，并及时提示风险。',
     'ประเมินและพัฒนา': '评估与优化',
     'ทบทวนผลด้านต้นทุน ประสิทธิภาพ และการปฏิบัติตามกฎหมาย เพื่อปรับแผนต่อเนื่อง': '复盘成本、效率及合规表现，持续优化方案。',
-    'วัดอรุณ กรุงเทพมหานคร': '曼谷郑王庙',
+    'วัดอรุณราชวรารามราชวรมหาวิหาร กรุงเทพมหานคร': '曼谷郑王庙',
     'OUR COMMITMENT': '我们的承诺',
-    'ให้ทุกธุรกิจจีนที่เข้าสู่ตลาดไทย': '助力每一家进入泰国市场的中国企业',
-    'ได้รับบริการ HR ที่ไว้วางใจได้': '获得值得信赖的人力资源服务',
-    'มืออาชีพ · ร่วมกันเติบโต · เคารพข้ามวัฒนธรรม': '专业 · 共赢 · 尊重跨文化差异',
-    'โทร 099 7824724': '致电 +66 99 782 4724',
-    'Professionalism · Mutual Prosperity · Cross-cultural Respect': '专业 · 共赢 · 尊重跨文化差异',
+    'เพื่อสนับสนุนธุรกิจจีนทุกรายที่เข้ามาดำเนินธุรกิจในประเทศไทย': '为所有在泰国开展业务的中国企业提供支持与服务。',
+    'ได้รับบริการด้านทรัพยากรบุคคลที่เชื่อถือได้และไว้วางใจได้': '获得可靠且值得信赖的人力资源服务。',
+    'มืออาชีพ · เติบโตไปด้วยกัน · เคารพความหลากหลายทางวัฒนธรรม': '专业 · 共同成长 · 尊重多元文化',
+    'ติดต่อสอบถาม 099 7824724': '咨询电话：+66 99 782 4724',
+    'Professionalism · Mutual Prosperity · Cross-cultural Respect': '专业 · 共同繁荣 · 尊重多元文化',
     'ENGMA (THAILAND) COMPANY LIMITED': 'ENGMA (THAILAND) COMPANY LIMITED',
     'TEL 099 7824724': '电话 +66 99 782 4724',
     '© 2026 ENGMA THAILAND': '© 2026 ENGMA THAILAND',
     'Engma Thailand | บริการทรัพยากรบุคคลจีน-ไทย': 'Engma Thailand | 中泰人力资源服务',
-    'พันธมิตรบริการทรัพยากรบุคคลครบวงจร สำหรับธุรกิจจีนที่ลงทุนและเติบโตในประเทศไทย': '为在泰投资发展的中资企业提供一站式人力资源服务。',
+    'พันธมิตรด้านบริการทรัพยากรบุคคลแบบครบวงจร เพื่อสนับสนุนธุรกิจจีนในการลงทุนและเติบโตอย่างยั่งยืนในประเทศไทย': '为中国企业在泰国投资与可持续发展提供一站式人力资源服务的合作伙伴。',
     '24 ปี': '24 年',
     '2 แสนคน+': '20 万人以上',
     '5 ล้านคน': '500 万人',
@@ -982,7 +982,7 @@ export default function Home() {
     document.documentElement.lang = locale;
     document.title = t('Engma Thailand | บริการทรัพยากรบุคคลจีน-ไทย');
     const description = document.querySelector('meta[name="description"]');
-    description?.setAttribute('content', t('พันธมิตรบริการทรัพยากรบุคคลครบวงจร สำหรับธุรกิจจีนที่ลงทุนและเติบโตในประเทศไทย'));
+    description?.setAttribute('content', t('พันธมิตรด้านบริการทรัพยากรบุคคลแบบครบวงจร เพื่อสนับสนุนธุรกิจจีนในการลงทุนและเติบโตอย่างยั่งยืนในประเทศไทย'));
   }, [locale, t]);
 
   const visibleServices = useMemo(
@@ -1306,9 +1306,9 @@ export default function Home() {
       </section>
 
       <section className="closing" id="contact">
-        <img src={assetPath(images.closing)} alt={t('วัดอรุณ กรุงเทพมหานคร')} />
+        <img src={assetPath(images.closing)} alt={t('วัดอรุณราชวรารามราชวรมหาวิหาร กรุงเทพมหานคร')} />
         <div className="closing-shade" />
-        <div className="closing-content"><p>{t('OUR COMMITMENT')}</p><h2>{t('ให้ทุกธุรกิจจีนที่เข้าสู่ตลาดไทย')}<br />{t('ได้รับบริการ HR ที่ไว้วางใจได้')}</h2><p className="closing-values">{t('มืออาชีพ · ร่วมกันเติบโต · เคารพข้ามวัฒนธรรม')}</p><div><a className="button button-primary" href="tel:+66997824724">{t('โทร 099 7824724')} <span>↗</span></a><a className="button button-ghost" href="mailto:info@engma.co.th">info@engma.co.th</a></div></div>
+        <div className="closing-content"><p>{t('OUR COMMITMENT')}</p><h2>{t('เพื่อสนับสนุนธุรกิจจีนทุกรายที่เข้ามาดำเนินธุรกิจในประเทศไทย')}<br />{t('ได้รับบริการด้านทรัพยากรบุคคลที่เชื่อถือได้และไว้วางใจได้')}</h2><p className="closing-values">{t('มืออาชีพ · เติบโตไปด้วยกัน · เคารพความหลากหลายทางวัฒนธรรม')}</p><div><a className="button button-primary" href="tel:+66997824724">{t('ติดต่อสอบถาม 099 7824724')} <span>↗</span></a><a className="button button-ghost" href="mailto:info@engma.co.th">info@engma.co.th</a></div></div>
       </section>
 
       <footer>
